@@ -1,0 +1,109 @@
+.app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #f2f2f7;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #d43f3f;
+  margin-bottom: 20px;
+}
+
+.controls {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+select {
+  padding: 8px;
+  margin-left: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  display: inline-block;
+  margin-top: 20px;
+  width: 350px;
+}
+
+.hanzi {
+  font-size: 64px;
+  margin: 20px 0;
+  color: #333;
+}
+
+.audio-btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.audio-btn:hover {
+  background: #388e3c;
+}
+
+input {
+  padding: 10px;
+  font-size: 18px;
+  margin: 10px;
+  width: 200px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #d43f3f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a62d2d;
+}
+
+.feedback {
+  margin: 15px 0;
+  font-size: 18px;
+  min-height: 24px;
+}
+
+.score {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Progress Tracker */
+.progress-box {
+  margin-top: 20px;
+}
+
+.progress-bar {
+  background: #ddd;
+  height: 20px;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: #4caf50;
+  height: 100%;
+  transition: width 0.3s ease-in-out;
+}
